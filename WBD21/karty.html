@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Francii</title>
+  <style>
+    .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+    #Základní-informace:checked ~ .Základní-informace { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */
+    #Rozloha:checked ~ .Rozloha { display: block; }
+    #Sousedi:checked ~ .Sousedi { display: block; }
+    section { 
+        background-color: cadetblue;
+    padding: 12px;
+    }
+    body { sergin: 0; }
+    h1 { text-align: center; }
+    .tabs { width:100%; max-width: 800px; margin: 60px auto; }
+    .tabs p, .tab-head { padding: 12px;
+        background-color: aqua;
+        border: 5px solid blue; 
+        border-radius: 24px; 
+        margin: 0;                                
+    }
+    .tab-head {
+        position: relative;
+        top: 5px;
+        left: 20px;
+        display: inline-block;
+        border-radius: 24px 24px 0 0;
+       
+    }
+    .tab-switch:checked + label { border-bottom-color: green }
+
+    </style>
+</head>
+<a class="odkaz odkaz-zpět" href="index.html">zpět na hlavní stránku</a>
+<body>
+ 
+  <section>
+  <h1>Francie</h1>
+  <div class="tabs">
+  <input type="radio" name="tab-switch" class="tab-switch" id="Základní-informace">
+  <label class="tab-head" for="Základní-informace">Základní informace</label>
+  <input type="radio" name="tab-switch" class="tab-switch" id="Rozloha">
+  <label class="tab-head" for="Rozloha">Rozloha</label>
+  <input type="radio" name="tab-switch" class="tab-switch" id="Sousedi">
+  <label class="tab-head" for="Sousedi">Sousedi</label>
+ 
+  <p class="Základní-informace">je stát nacházející se především v západní Evropě. Mezi její zámořské oblasti a území patří Francouzská Guyana v Jižní Americe, Saint Pierre a Miquelon v severním Atlantiku, Francouzské Antily a mnoho ostrovů v Oceánii a Indickém oceánu.</p>
+  <p class="Rozloha">Francie se dělí na osmnáct integrálních regionů, na ploše asi 644 000 km² žije 68,6 milionů obyvatel.[1][2] Hlavním a největším městem je Paříž, mezi další významné městské oblasti patří Lyon, Marseille, Lille a Toulouse..</p>
+  <p class="Sousedi">Francie (metropolitní) sousedí v Evropě s 8 státy: Belgií a Lucemburskem na severu, Německem, Švýcarskem a Itálií na východě, a na jihu se Španělskem, Andorrou a Monakem. Včetně zámořských území (Francouzská Guyana) hraničí také s Brazílií a Surinamem.</p>
+  </div>
+</section>
+ 
+</body>
+</html>
+ 
